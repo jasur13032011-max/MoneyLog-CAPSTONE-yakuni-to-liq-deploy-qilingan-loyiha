@@ -1,0 +1,1 @@
+# MoneyLog-CAPSTONE-yakuni-to-liq-deploy-qilingan-loyiha
